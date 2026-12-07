@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">واو</string>
+    <string name="welcome_text">تطبيق مهام يومية جاهز للاستخدام</string>
+    <string name="screen_title">مهامي</string>
+    <string name="add_hint">أضف عنصر جديد…</string>
+    <string name="add_btn">إضافة</string>
+    <string name="feature_1">إضافة مهمة</string>
+    <string name="feature_2">تعليم كمكتملة</string>
+    <string name="feature_3">حذف مهمة</string>
+    <string name="feature_4">عدّاد الإنجاز</string>
+</resources>
